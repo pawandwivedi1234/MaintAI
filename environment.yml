@@ -1,0 +1,22 @@
+name: maint_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyter
+  - ipykernel
+  - streamlit
+  - pip:
+      - joblib
+      - openpyxl
+
+
+
+
